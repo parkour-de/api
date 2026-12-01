@@ -58,7 +58,8 @@ type Config struct {
 		Languages []Language `yaml:"languages"`
 		UserTypes []string   `yaml:"user_types"`
 	} `yaml:"settings"`
-	Path string
+	Deploy map[string]string `yaml:"deploy"`
+	Path   string
 }
 
 var ConfigInstance *Config

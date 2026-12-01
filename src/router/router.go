@@ -136,6 +136,7 @@ func NewServer(configPath string, test bool) *http.Server {
 
 	r.POST("/api/server/mail", serverHandler.ChangeMailPassword)
 	r.POST("/api/server/minecraft/whitelist", serverHandler.AddUsernameToWhitelist)
+	r.POST("/api/server/deploy/:app", serverHandler.Deploy)
 
 	r.POST("/api/photo/upload", photoHandler.Upload)
 
